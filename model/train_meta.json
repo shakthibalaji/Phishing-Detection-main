@@ -1,0 +1,22 @@
+{
+  "dataset": "C:\\Users\\hemac\\OneDrive\\Desktop\\Projects\\Phishing_Guide\\Data\\PhiUSIIL_Phishing_URL_Dataset.csv",
+  "url_col": "URL",
+  "label_col": "label",
+  "label_meaning": {
+    "0": "phishing",
+    "1": "legitimate"
+  },
+  "confusion_matrix": [
+    [
+      20004,
+      185
+    ],
+    [
+      7,
+      26963
+    ]
+  ],
+  "roc_auc_legit": 0.9983152461004721,
+  "n_train": 188636,
+  "n_test": 47159
+}
